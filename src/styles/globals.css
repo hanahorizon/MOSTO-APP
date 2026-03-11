@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+
+.section-gradient {
+  background: linear-gradient(
+    123deg,
+    #EAEEFF 0%,
+    #FDE8FF 51%,
+    #FFE7FF 83%,
+    #E5F0FF 100%
+  );
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee {
+  animation: marquee 20s linear infinite;
+}
+
